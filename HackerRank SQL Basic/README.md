@@ -61,6 +61,6 @@ This certificate was earned by **Harsh Shigvan** after successfully completing t
 
 <div align="center">
 
-**SQL • Data Analysis • Problem Solving**
+**SQL • Data Analysis • Problem Solvings**
 
 </div>
